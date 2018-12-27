@@ -10,20 +10,35 @@ Application price is set in virtual units [PMC](RateContract#PMC)
     addApp(
         uint32 hashType,      // default 1 - IPFS
         uint32 appType,       // default 0 - android application 
-        uint price,           // price App in virtual units
+        uint price,           // price App in virtual units PMC
         bool publish,         // the developer decides whether to publish or not
         string hash)          // hash of content in storage system
 
 ###  buyAppObj
+The developer independently registers objects and their price using the [SetPrice](Application#setPrice) method.
+
+The object with ID = 0 is reserved and contains the price of the application.
+
+The purchase of an object can be carried out without indicating the price or with an indication
+If the price is set, the smart contract will check the price of the object.
+
 Buy object without check price
 
-    buyAppObj(uint _app, address _node, uint _obj)
+    buyAppObj(
+        uint app,             // application ID 
+        address node,         // node address through which the purchase occurred  
+        uint obj)             // object ID
 
 Buy object with check price
 
-    buyAppObj(uint _app, address _node, uint _obj, uint _price)
+    buyAppObj(
+        uint app,             // application ID 
+        address node,         // node address through which the purchase occurred  
+        uint obj,             // object ID
+        uint price)           // price Object in virtual units PMC
 
 ### buyAppSub
+
 Buy subscription without check price
 
     buyAppSub(uint _app, address _node, uint _obj)
