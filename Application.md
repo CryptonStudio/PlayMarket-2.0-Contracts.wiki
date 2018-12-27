@@ -2,6 +2,7 @@
 
 ### AddApp
 Registering a New Application
+
 Currently supported only IPFS storage system and Android applications
 
     addApp(
