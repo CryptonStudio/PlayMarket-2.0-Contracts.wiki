@@ -1,5 +1,9 @@
 ### DAO PlayMarket 2.0 Smart contracts description and documentation
 
+To get started:
+1. Sign up as a developer: [addDev](Developer#addDev)
+1. Add application: [addApp](Application#addApp)
+
 ### Methods
 
 #### Application
