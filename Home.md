@@ -1,1 +1,2 @@
-Welcome to the PlayMarket-2.0-Contracts wiki!
+[DAO PlayMarket 2.0 Smart Contracts Documentation](/Documentation)
+
