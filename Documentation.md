@@ -41,5 +41,12 @@
 * [getRevenueNode](Documentation#getRevenueNode)
 * [getDepositNode](Documentation#getDepositNode)
 
+#### STO
+* [addAppICOInfo](Documentation#addAppICOInfo)
+* [addAppICO](Documentation#addAppICO)
+* [changeHashAppICO](Documentation#changeHashAppICO)
+* [delAppICO](Documentation#delAppICO)
+
+
 #### addApp
 
