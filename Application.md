@@ -19,7 +19,7 @@ The developer independently registers objects and their price using the [SetPric
 
 The object with ID = 0 is reserved and contains the price of the application.
 
-The purchase of an object can be carried out without indicating the price or with an indication
+The purchase of an object can be carried out without indicating the price or with an indication.
 If the price is set, the smart contract will check the price of the object.
 
 Buy object without check price
