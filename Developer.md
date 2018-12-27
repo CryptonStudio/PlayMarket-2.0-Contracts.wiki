@@ -12,8 +12,8 @@ Registering a New Developer.
 Developer name change.
 
     changeNameDev(
-        bytes32 name,         // developer name
-        bytes32 desc          // developer description         
+        bytes32 name,         // new developer name
+        bytes32 desc          // new developer description         
     )
 
 ### collectDev
