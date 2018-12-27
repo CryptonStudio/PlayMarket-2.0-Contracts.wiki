@@ -23,7 +23,7 @@ Transferring funds to the developer's address.
     collectDev()
 
 ### getNameDev
-Returns Developer Name
+Returns Developer Name.
 
     getNameDev(
         address dev          // developer address 
@@ -37,21 +37,21 @@ Returns developer lock status.
     ) returns (bool)         // default - false  
 
 ### getRatingDev
-Returns developer rating
+Returns developer rating.
     
     getRatingDev(
         address dev          // developer address
     ) returns (int256)       // developer rating  
 
 ### getRevenueDev
-Returns the current amount earned by the developer
+Returns the current amount earned by the developer.
 
     getRevenueDev(
         address dev          // developer address
     ) returns (uint256)      // developer revenue  
 
 ### getInfoDev
-Returns additional information about the developer
+Returns additional information about the developer.
 
     getInfoDev(
         address dev          // developer address
