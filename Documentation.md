@@ -3,7 +3,7 @@
 ### Methods
 
 #### Application
-* [addApp(uint32 _hashType, uint32 _appType, uint _price, bool _publish, string _hash)](addApp)
+* [addApp(uint32 _hashType, uint32 _appType, uint _price, bool _publish, string _hash)](Documentation/addApp)
 * [buyAppObj(uint _app, address _node, uint _obj)](buyAppObj)
 * [buyAppObj(uint _app, address _node, uint _obj, uint _price)](buyAppObj)
 
