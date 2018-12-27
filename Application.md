@@ -2,6 +2,7 @@
 
 ### AddApp
 Registering a New Application
+
     addApp(
         uint32 hashType,      // default 0 - IPFS
         uint32 appType,       // default 0 - android application 
