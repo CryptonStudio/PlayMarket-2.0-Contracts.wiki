@@ -46,7 +46,3 @@
 * [addAppICO](Documentation#addAppICO)
 * [changeHashAppICO](Documentation#changeHashAppICO)
 * [delAppICO](Documentation#delAppICO)
-
-
-#### addApp
-
