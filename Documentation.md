@@ -2,11 +2,11 @@
 
 ### Methods
 
-## Application
+#### Application
 * [addApp]()
 * [buyAppObj(uint _app, address _node, uint _obj)]()
 * [buyAppObj(uint _app, address _node, uint _obj, uint _price)]()
 
-## Developer
-* []addDev() 
+#### Developer
+* [addDev]() 
 
