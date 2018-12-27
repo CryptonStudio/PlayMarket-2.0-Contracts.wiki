@@ -3,18 +3,18 @@
 ### Methods
 
 #### Application
-* [addApp](Documentation#addApp)
-* [buyAppObj](Documentation#buyAppObj)
-* [buyAppSub](Documentation#buyAppSub)
-* [changeHashApp](Documentation#changeHashApp)
-* [changePublish](Documentation#changePublish)
-* [setPrice](Documentation#setPrice)
-* [setDuration](Documentation#setDuration)
-* [getDeveloper](Documentation#getDeveloper)
-* [getBuyObject](Documentation#getBuyObject)
-* [getTimeSubscription](Documentation#getTimeSubscription)
-* [getInfoApp](Documentation#getInfoApp)
-* [feedbackRating](Documentation#feedbackRating)
+* [addApp](Application#addApp)
+* [buyAppObj](Application#buyAppObj)
+* [buyAppSub](Application#buyAppSub)
+* [changeHashApp](Application#changeHashApp)
+* [changePublish](Application#changePublish)
+* [setPrice](Application#setPrice)
+* [setDuration](Application#setDuration)
+* [getDeveloper](Application#getDeveloper)
+* [getBuyObject](Application#getBuyObject)
+* [getTimeSubscription](Application#getTimeSubscription)
+* [getInfoApp](Application#getInfoApp)
+* [feedbackRating](Application#feedbackRating)
 
 #### Developer
 * [addDev](Documentation#addDev) 
