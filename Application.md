@@ -70,5 +70,11 @@ change hash application in storage system, after change - confirmation sets to f
         string hash,          // hash of content in storage system
         uint32 hashType)      // default 1 - IPFS
 
+### changePublish
+change application visibility
+
+    changePublish(
+        uint app,             // application ID
+        bool publish)         // true - publish/false - unpublish
 
 
