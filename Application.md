@@ -123,7 +123,10 @@ only Developer may register prices of objects.
 get developer address by application ID.
 
     getDeveloper(
-        uint app)             // application ID
+        uint app              // application ID
+    ) returns (
+        address developer     // developer address
+    )
 
 ### getBuyObject
 check objects buy.
