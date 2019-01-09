@@ -83,6 +83,10 @@ register the price(s) of the object(s).
 
 only Developer may register prices of objects.
 
+AppsPurchases[_app][_user][_obj] = true/false;
+
+mapping (uint => mapping (address => mapping (uint => bool))) AppsPurchases; 
+
     setPrice(
         uint app,             // application ID
         uint obj,             // object ID
@@ -103,6 +107,10 @@ only Developer may register prices of objects.
 register the price(s) of the object(s) (object => subscription).
 
 only Developer may register prices of objects.
+
+AppsSubscription[_app][_user][_obj] = end time subscription;
+
+mapping (uint => mapping (address => mapping (uint => uint))) AppsSubscriptions; 
 
     setDuration(
         uint app,             // application ID
