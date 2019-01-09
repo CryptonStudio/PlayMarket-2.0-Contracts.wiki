@@ -83,7 +83,7 @@ register the price(s) of the object(s).
 
 only Developer may register prices of objects.
 
-AppsOBJ[application][object] = price; (in virtual units (PMC))
+AppsOBJprice[application][object] = price; (in virtual units (PMC))
 
 mapping (uint => mapping (uint => uint)) AppsOBJprice;
 
@@ -108,7 +108,7 @@ register the price(s) of the object(s) (object => subscription).
 
 only Developer may register prices of objects.
 
-AppsOBJ[application][object] = price; (in virtual units (PMC))
+AppsOBJduration[application][object] = price; (in virtual units (PMC))
 
 mapping (uint => mapping (uint => uint)) AppsOBJduration;
 
