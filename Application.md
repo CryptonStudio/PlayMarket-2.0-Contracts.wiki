@@ -79,7 +79,23 @@ change application visibility
 
 
 ### setPrice
-    setPrice(uint _app, uint _obj, uint _price)
+register the price(s) of the object(s)
+
+    setPrice(
+        uint app,             // application ID
+        uint obj,             // object ID
+        uint price)           // price of object
+
+    setPrice(
+        uint app,             // application ID
+        uint[] arrObj,        // array of object ID
+        uint[] arrPrice)      // array price of object
+
+    setPrice(
+        uint app,             // application ID
+        uint[] arrObj,        // array of object ID
+        uint price)           // price for array of object
+
 
 ### setDuration
     setDuration(uint _app, uint _obj, uint _duration)
