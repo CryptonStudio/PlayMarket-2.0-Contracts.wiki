@@ -18,7 +18,7 @@ accrual tokens on msg.sender address is proportional to the balance of PMT token
         uint limit)             // limit for iteration in Tokens array
 
 ### withdraw
-withdraw tokens from contract to address
+withdraw tokens from contract to msg.sender address
 
     withdraw(
         address token,          // token address
