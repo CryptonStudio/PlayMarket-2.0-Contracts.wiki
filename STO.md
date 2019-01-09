@@ -18,6 +18,7 @@ Preliminary registration of information is necessary due to the limitations of t
 
 ### changeHashAppICO
 change information about STO.
+
     changeHashAppICO(
         uint app,                   // application ID
         string hash,                // hash of content STO in storage system
