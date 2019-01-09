@@ -16,11 +16,20 @@ withdrawal ETH from the exchange
 
 
 ### depositToken
-deposit tokens to the exchange
+deposit tokens to the exchange (for ERC20)
 
     depositToken(
         address token,              // address of the token to enter the exchange 
         uint amount)                // amount of tokens to enter the exchange          
+
+
+### tokenFallback
+deposit tokens to the exchange (for ERC223)
+
+    tokenFallback(
+        address owner,              // owner token 
+        uint256 amount,             // amount of tokens to enter the exchange 
+        bytes data)                 // payload          
 
 
 ### withdrawToken
