@@ -7,7 +7,7 @@
 ### makeDeposit
 make deposit PMT
 
-make sure, approve tokens to this contract first!
+make sure, approve (ERC20.approve(...)) tokens to this contract first!
 
     makeDeposit(
         uint value                // number of PMT tokens
