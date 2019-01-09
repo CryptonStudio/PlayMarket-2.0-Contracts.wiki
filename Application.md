@@ -111,6 +111,17 @@ check time subscription by application ID.
         uint time)            // end time subscription
 
 ### getInfoApp
+return information about application.
+
+    getInfoApp(
+        uint app              // application ID
+    ) returns (
+        uint32 hashType,      // default 1 - IPFS
+        uint32 appType,       // default 0 - android application 
+        bool publish,         // true - publish/false - unpublish
+        bool confirmation,    // true - confirmed/false - unconfirmed
+        uint price,           // price of application
+        string hash)          // hash of content in storage system
 
 ### feedbackRating
 We do not store the data in the contract, but generate the event. This allows you to make feedback as cheap as possible. The event generation costs 8 wei for 1 byte, and data storage in the contract 20,000 wei for 32 bytes.
