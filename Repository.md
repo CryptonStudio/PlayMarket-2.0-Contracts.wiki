@@ -16,7 +16,7 @@ make sure, approve tokens to this contract first!
 ### refund
 refund deposit PMT to msg.sender address.
 
-WithdrawIsBlockedByFund must be false.
+WithdrawIsBlockedByFund must be false and output only free tokens (not locked).
 
     refund (
         uint value                // number of PMT tokens
@@ -25,10 +25,10 @@ WithdrawIsBlockedByFund must be false.
 ### getVoted
 
     getVoted(
-        uint _propID, 
-        address _voter) 
+        uint propID,              // proposal number 
+        address voter)            // address of voter  
     returns (
-        uint)   
+        uint)                     // number of votes (number of PMT tokens)
 
 
 ### getBalance
