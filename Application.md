@@ -79,7 +79,9 @@ change application visibility
 
 
 ### setPrice
-register the price(s) of the object(s)
+register the price(s) of the object(s).
+
+only Developer may register prices of objects.
 
     setPrice(
         uint app,             // application ID
@@ -98,7 +100,24 @@ register the price(s) of the object(s)
 
 
 ### setDuration
-    setDuration(uint _app, uint _obj, uint _duration)
+register the price(s) of the object(s) (object => subscription).
+
+only Developer may register prices of objects.
+
+    setDuration(
+        uint app,             // application ID
+        uint obj,             // object ID
+        uint price)           // price of object
+
+    setDuration(
+        uint app,             // application ID
+        uint[] arrObj,        // array of object ID
+        uint[] arrPrice)      // array price of object
+
+    setDuration(
+        uint app,             // application ID
+        uint[] arrObj,        // array of object ID
+        uint price)           // price for array of object
 
 ### getDeveloper
 get developer address by application ID.
