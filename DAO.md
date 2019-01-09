@@ -1,3 +1,17 @@
+## DAO events
+
+### ProposalAdded
+    event ProposalAdded(uint proposalID, address recipient, uint amount, string description, string fullDescHash);
+### Voted
+    event Voted(uint proposalID, bool position, address voter, string justification);
+### ProposalTallied
+    event ProposalTallied(uint proposalID, uint votesSupport, uint votesAgainst, uint quorum, bool active);    
+### ChangeOfRules
+    event ChangeOfRules(uint newMinimumQuorum, uint newdebatingPeriodDuration, uint newRequisiteMajority);
+### Payment
+    event Payment(address indexed sender, uint amount);
+
+
 ## DAO methods
 
 ### addProposal
