@@ -47,9 +47,9 @@ Adding a New Proposal
 ### vote
 
     vote(
-        uint proposalID, 
-        bool supportsProposal, 
-        string justificationText) 
+        uint proposalID,              // proposal number
+        bool supportsProposal,        // true - support, false - against
+        string justificationText)     // optional - justification text
 
 ### executeProposal
 
@@ -58,17 +58,18 @@ Adding a New Proposal
         bytes transactionByteCode)    // if the proposal contained a bytecode, you need to send it
 
 ### checkProposalCode
+Check if a proposal code matches
 
     checkProposalCode(
-        uint proposalID, 
-        address recipient, 
-        uint amount, 
-        bytes transactionByteCode)
+        uint proposalID,              // proposal number
+        address recipient,            // who to send the ether to
+        uint amount,                  // amount of ether to send
+        bytes transactionByteCode)    // bytecode of transaction
 
 ### changeVotingRules
 
     function changeVotingRules(
-        uint minimumQuorum,
-        uint debatingPeriodDuration,
-        uint requisiteMajority
+        uint minimumQuorum,           // how many members must vote on a proposal for it to be executed 
+        uint debatingPeriodDuration,  // the minimum amount of delay between when a proposal is made and when it can be executed
+        uint requisiteMajority        // the proposal needs to have 50% plus this number
     )
