@@ -45,6 +45,7 @@ Adding a New Proposal
         bytes   transactionByteCode)  // bytecode of transaction
 
 ### vote
+Log a vote for a proposal
 
     vote(
         uint proposalID,              // proposal number
@@ -52,6 +53,7 @@ Adding a New Proposal
         string justificationText)     // optional - justification text
 
 ### executeProposal
+Finish vote
 
     executeProposal(
         uint proposalID,              // proposal number
@@ -67,6 +69,7 @@ Check if a proposal code matches
         bytes transactionByteCode)    // bytecode of transaction
 
 ### changeVotingRules
+Change voting rules
 
     function changeVotingRules(
         uint minimumQuorum,           // how many members must vote on a proposal for it to be executed 
