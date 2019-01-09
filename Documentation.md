@@ -10,6 +10,7 @@ To get started:
 * [addApp](Application#addApp)
 * [buyAppObj](Application#buyAppObj)
 * [buyAppSub](Application#buyAppSub)
+* [buy](Application#buy)
 * [changeHashApp](Application#changeHashApp)
 * [changePublish](Application#changePublish)
 * [setPrice](Application#setPrice)
