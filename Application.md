@@ -61,4 +61,14 @@ Buy without checks
         uint app,             // application ID  
         address node,         // node address through which the purchase occurred   
         uint obj)             // object ID
-    
+
+### changeHashApp
+change hash application in storage system, after change - confirmation sets to false.
+
+    changeHashApp(
+        uint app,             // application ID
+        string hash,          // hash of content in storage system
+        uint32 hashType)      // default 1 - IPFS
+
+
+
