@@ -46,8 +46,29 @@ Adding a New Proposal
 
 ### vote
 
+    vote(
+        uint proposalID, 
+        bool supportsProposal, 
+        string justificationText) 
+
 ### executeProposal
+
+    executeProposal(
+        uint proposalID,              // proposal number
+        bytes transactionByteCode)    // if the proposal contained a bytecode, you need to send it
 
 ### checkProposalCode
 
+    checkProposalCode(
+        uint proposalID, 
+        address recipient, 
+        uint amount, 
+        bytes transactionByteCode)
+
 ### changeVotingRules
+
+    function changeVotingRules(
+        uint minimumQuorum,
+        uint debatingPeriodDuration,
+        uint requisiteMajority
+    )
