@@ -11,14 +11,14 @@
 ## Foundation methods
 
 ### getTokens
-accrual tokens on msg.sender address is proportional to the balance of PMT tokens in the repository.
+accrual tokens on **msg.sender** address is proportional to the balance of PMT tokens in the repository.
     
     getTokens(
         uint offset,            // offset in Tokens array
         uint limit)             // limit for iteration in Tokens array
 
 ### withdraw
-withdraw tokens from contract to msg.sender address
+withdraw tokens from contract to **msg.sender** address
 
     withdraw(
         address token,          // token address
