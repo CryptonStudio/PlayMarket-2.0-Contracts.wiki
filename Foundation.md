@@ -25,6 +25,19 @@ withdraw tokens from contract to address
         uint value)             // numbers of tokens
 
 ### getFund
+balance of tokens on the contract.
+
+    getFund(
+        address token,          // token address
+        address owner           // owner address
+    ) returns (
+        uint balance)           // balance of tokens on the contract
 
 ### getWithdrawn
+balance of tokens already withdrawn from this contract.
 
+    getWithdrawn(
+        address token,          // token address
+        address owner           // owner address
+    ) returns (
+        uint balance)           // balance of tokens already withdrawn from this contract
