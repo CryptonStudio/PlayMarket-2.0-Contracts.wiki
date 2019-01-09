@@ -78,3 +78,25 @@ change application visibility
         bool publish)         // true - publish/false - unpublish
 
 
+### setPrice
+    setPrice(uint _app, uint _obj, uint _price)
+
+### setDuration
+    setDuration(uint _app, uint _obj, uint _duration)
+
+### getDeveloper
+
+### getBuyObject
+
+### getTimeSubscription
+
+### getInfoApp
+
+### feedbackRating
+We do not store the data in the contract, but generate the event. This allows you to make feedback as cheap as possible. The event generation costs 8 wei for 1 byte, and data storage in the contract 20,000 wei for 32 bytes.
+
+    feedbackRating(
+        uint app,               // application ID
+        uint vote,              // rating (1-5)
+        string description,     // feedback comment
+        bytes32 txIndex)        // identifier comment for the answer
