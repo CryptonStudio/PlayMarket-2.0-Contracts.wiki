@@ -20,7 +20,7 @@ At this moment: 1PMC = 1$.
 
 ## RateContract methods
 ### getRate
-returns Rate of coin to PMC (with the exception of rate["ETH"])
+returns Rate of coin to PMC, with the exception of rate["ETH"].
 
     getRate(
          bytes32 code     // currency code
