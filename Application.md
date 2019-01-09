@@ -83,9 +83,9 @@ register the price(s) of the object(s).
 
 only Developer may register prices of objects.
 
-AppsPurchases[_app][_user][_obj] = true/false;
+AppsOBJ[application][object] = price; (in virtual units (PMC))
 
-mapping (uint => mapping (address => mapping (uint => bool))) AppsPurchases; 
+mapping (uint => mapping (uint => uint)) AppsOBJprice;
 
     setPrice(
         uint app,             // application ID
@@ -108,9 +108,9 @@ register the price(s) of the object(s) (object => subscription).
 
 only Developer may register prices of objects.
 
-AppsSubscription[_app][_user][_obj] = end time subscription;
+AppsOBJ[application][object] = price; (in virtual units (PMC))
 
-mapping (uint => mapping (address => mapping (uint => uint))) AppsSubscriptions; 
+mapping (uint => mapping (uint => uint)) AppsOBJduration;
 
     setDuration(
         uint app,             // application ID
