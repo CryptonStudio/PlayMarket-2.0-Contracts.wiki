@@ -41,12 +41,24 @@ Buy object with check price
 
 Buy subscription without check price
 
-    buyAppSub(uint _app, address _node, uint _obj)
+    buyAppSub(
+        uint app,             // application ID  
+        address node,         // node address through which the purchase occurred   
+        uint obj)             // object ID
 
 Buy subscription with check price
- 
-    buyAppSub(uint _app, address _node, uint _obj, uint _price)
+
+    buyAppSub(
+        uint app,             // application ID  
+        address node,         // node address through which the purchase occurred   
+        uint obj,             // object ID
+        uint price)           // price Object in virtual units PMC
 
 ### buy
-    buy(uint _app, address _node, uint _obj)
+Buy without checks
+
+    buy(
+        uint app,             // application ID  
+        address node,         // node address through which the purchase occurred   
+        uint obj)             // object ID
     
