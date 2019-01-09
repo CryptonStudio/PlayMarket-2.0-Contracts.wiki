@@ -85,10 +85,30 @@ change application visibility
     setDuration(uint _app, uint _obj, uint _duration)
 
 ### getDeveloper
+get developer address by application ID.
+
+    getDeveloper(
+        uint app)             // application ID
 
 ### getBuyObject
+check objects buy.
+
+    getBuyObject(
+        uint app,             // application ID
+        address user,         // user address  
+        uint obj              // object ID
+    ) returns (
+        uint result)          // true - buyed, false - did not buy
 
 ### getTimeSubscription
+check time subscription by application ID.
+
+    getTimeSubscription(
+        uint app,             // application ID
+        address user,         // user address  
+        uint obj              // object ID
+    ) returns (
+        uint time)            // end time subscription
 
 ### getInfoApp
 
