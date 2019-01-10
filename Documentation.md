@@ -1,8 +1,10 @@
 ### DAO PlayMarket 2.0 Smart contracts description and documentation
 
 To get started:
-1. Sign up as a developer: [addDev](Developer#addDev)
-1. Add application: [addApp](Application#addApp)
+1. Sign up as a developer: [addDev](https://dev.playmarket.io/)
+1. Register application: [addApp](https://dev.playmarket.io/)
+1. Register objects and their prices if necessary.
+1. Integrate [DAO PlayMarket 2.0 SDK](https://github.com/CryptonStudio/PlayMarket-2.0-SDK) into your application.
 
 ### Methods
 
