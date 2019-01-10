@@ -35,11 +35,11 @@ WithdrawIsBlockedByFund must be false and output only free tokens (not locked).
 get a full balance
 
     getBalance(
-        address owner                // owner address
+        address owner             // owner address
     ) 
 ### getNotLockedBalance
 get a free balance, excluding voting tokens
 
     getNotLockedBalance(
-        address owner                // owner address
+        address owner             // owner address
     ) 
