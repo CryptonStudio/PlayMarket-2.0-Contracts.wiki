@@ -78,12 +78,12 @@ get information about Node.
     getInfoNode(
         address node                      // node address
     ) returns (
-        uint32 hashType, 
-        bool collectState, 
-        uint collectTime, 
-        string hash, 
-        string ip, 
-        string coordinates
+        uint32 hashType,                  // default 0 - IPFS
+        bool collectState,                // true if the node requested a refund deposit
+        uint collectTime,                 // after this time Node may get back insurance deposit (both)  
+        string hash,                      // connect string
+        string ip,                        // IP address node
+        string coordinates                // node coordinates
     )
 
 ### getRevenueNode
@@ -99,10 +99,10 @@ get information about Node.
     getDepositNode (
         address node                      // node address
     ) returns (
-        uint ETH, 
-        uint PMT, 
-        uint minETH, 
-        uint minPMT, 
-        uint refundTime, 
-        bool refundState
+        uint ETH,                         // current Node insurance deposit in ETH
+        uint PMT,                         // current Node insurance deposit in PMT
+        uint minETH,                      // current minimal insurance deposit in ETH for this Node
+        uint minPMT,                      // current minimal insurance deposit in PMT for this Node
+        uint refundTime,                  // after this time Node may get back insurance deposit (both)
+        bool refundState                  // true if the node requested a refund deposit (can be a false, if the managing contract decides)
     ) 
