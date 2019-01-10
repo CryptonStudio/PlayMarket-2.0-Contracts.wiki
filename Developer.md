@@ -60,4 +60,4 @@ Returns additional information about the developer.
         bytes32 desc,        // developer description 
         bool state,          // default - true 
         uint32 store         // default - 1
-      )
+    )
